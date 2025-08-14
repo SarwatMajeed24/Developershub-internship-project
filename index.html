@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brand — E‑commerce Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bar">Free shipping on orders over $50 — Limited time!</div>
+
+  <header class="header container">
+    <a class="logo" href="index.html"><span class="dot"></span>Brand</a>
+
+    <form class="search" role="search" aria-label="Site search">
+      <select aria-label="Category" id="searchCat">
+        <option value="all">All</option>
+        <option>Phones</option>
+        <option>Audio</option>
+        <option>Computers</option>
+        <option>Cameras</option>
+      </select>
+      <input id="searchInput" placeholder="Search products..." />
+      <button type="submit">Search</button>
+    </form>
+
+    <nav class="quick">
+      <a href="#" class="link">Sign in</a>
+      <button class="icon-btn" aria-label="Favorites"><span class="i">❤</span><span class="badge" id="favCount">0</span></button>
+      <button class="icon-btn" aria-label="Cart"><span class="i">🛒</span><span class="badge" id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <nav class="nav container">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+    <ul id="navMenu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="list.html">List View</a></li>
+      <li><a href="grid.html">Grid View</a></li>
+      <li><a href="#">Support</a></li>
+    </ul>
+  </nav>
+
+  <main class="container layout">
+    <aside class="side">
+      <h3 class="side-title">Categories</h3>
+      <ul class="cats">
+        <li><a href="#">Smartphones</a></li>
+        <li><a href="#">Laptops</a></li>
+        <li><a href="#">Headphones</a></li>
+        <li><a href="#">Cameras</a></li>
+        <li><a href="#">Wearables</a></li>
+        <li><a href="#">Gaming</a></li>
+        <li><a href="#">Home Appliances</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+
+      <div class="promo-card">
+        <h4>Newsletter</h4>
+        <p>Get weekly deals & updates.</p>
+        <form id="subForm">
+          <input type="email" id="subEmail" placeholder="you@example.com" required />
+          <button>Subscribe</button>
+        </form>
+        <small class="muted" id="subMsg"></small>
+      </div>
+    </aside>
+
+    <section class="content">
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Latest trending <span class="accent">Electronic Items</span></h1>
+          <p>Upgrade your everyday with the newest tech at unbeatable prices.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="list.html">Shop now</a>
+            <a class="btn" href="grid.html">View deals</a>
+          </div>
+        </div>
+        <picture class="hero-media">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1600&auto=format&fit=crop" alt="Featured electronics" />
+        </picture>
+      </section>
+
+      <div class="chips">
+        <button class="chip">IPhone</button>
+        <button class="chip">Android</button>
+        <button class="chip">Camera</button>
+        <button class="chip">Laptop</button>
+        <button class="chip">Headphone</button>
+        <button class="chip">Watch</button>
+        <button class="chip">Speaker</button>
+      </div>
+
+      <section class="two-col">
+        <div class="deal-card">
+          <div class="deal-copy">
+            <h3>Deal of the Day</h3>
+            <p>Save up to 30% on select laptops. Limited stock.</p>
+            <a class="btn primary" href="grid.html">Grab deal</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop" alt="Laptop" />
+        </div>
+
+        <div class="rfq-card">
+          <h3>Send request to suppliers</h3>
+          <form id="rfqForm">
+            <div class="row">
+              <label class="field">
+                <span>Quantity</span>
+                <input id="rfqQty" type="number" min="1" value="100" />
+              </label>
+              <label class="field">
+                <span>Unit</span>
+                <select id="rfqUnit">
+                  <option>Pieces</option>
+                  <option>Boxes</option>
+                  <option>Sets</option>
+                </select>
+              </label>
+            </div>
+            <label class="field">
+              <span>Product</span>
+              <input id="rfqProduct" placeholder="e.g., Wireless Earbuds" />
+            </label>
+            <button class="btn primary" type="submit">Request Quote</button>
+            <div class="muted" id="rfqMsg" role="status"></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Recommended items</h2>
+          <a href="grid.html">See all</a>
+        </div>
+        <div class="grid" id="recommended"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Our extra services</h2>
+        </div>
+        <div class="services">
+          <article class="service">
+            <div class="s-icon">🚚</div>
+            <h4>Fast shipping</h4>
+            <p class="muted">2–5 business days worldwide.</p>
+          </article>
+          <article class="service">
+            <div class="s-icon">🛡️</div>
+            <h4>Secure payments</h4>
+            <p class="muted">Protected checkout & fraud monitoring.</p>
+          </article>
+          <article class="service">
+            <div class="s-icon">♻️</div>
+            <h4>Easy returns</h4>
+            <p class="muted">30-day return policy on most items.</p>
+          </article>
+          <article class="service">
+            <div class="s-icon">📞</div>
+            <h4>24/7 support</h4>
+            <p class="muted">We’re here to help anytime.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Suppliers by region</h2>
+        </div>
+        <div class="regions">
+          <a class="region" href="#">United States</a>
+          <a class="region" href="#">China</a>
+          <a class="region" href="#">United Kingdom</a>
+          <a class="region" href="#">Germany</a>
+          <a class="region" href="#">Turkey</a>
+          <a class="region" href="#">Pakistan</a>
+          <a class="region" href="#">India</a>
+          <a class="region" href="#">UAE</a>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <section class="newsletter">
+    <div class="newsletter-inner container">
+      <div>
+        <h3>Subscribe to our newsletter</h3>
+        <p class="muted">Get product updates, offers and more.</p>
+      </div>
+      <form id="newsForm" class="news-form">
+        <input type="email" id="newsEmail" placeholder="you@example.com" required />
+        <button class="btn primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div>
+        <a class="logo" href="index.html"><span class="dot"></span>Brand</a>
+        <p class="muted">Your trusted tech marketplace.</p>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">Company</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Support Center</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© <span id="year"></span> Brand. All rights reserved.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

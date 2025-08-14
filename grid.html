@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Grid View — Brand</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="grid.css">
+</head>
+
+<body>
+  <div class="bar">Free shipping on orders over $50 — Limited time!</div>
+
+  <header class="header container">
+    <a class="logo" href="index.html">
+      <span class="dot"></span>Brand
+    </a>
+  </header>
+
+  <main class="container">
+    <h1>Product Grid</h1>
+
+    <section class="grid-layout">
+      <!-- Sidebar Filters -->
+      <aside class="filters">
+        <h3>Filters</h3>
+
+        <label class="field">
+          <span>Category</span>
+          <select id="gCategory">
+            <option value="all">All</option>
+            <option value="Phones">Phones</option>
+            <option value="Audio">Audio</option>
+            <option value="Computers">Computers</option>
+            <option value="Cameras">Cameras</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Price min</span>
+          <input type="number" id="gMin" placeholder="0" min="0">
+        </label>
+
+        <label class="field">
+          <span>Price max</span>
+          <input type="number" id="gMax" placeholder="1500" min="0">
+        </label>
+
+        <label class="field">
+          <span>Search</span>
+          <input type="text" id="gSearch" placeholder="Search by name...">
+        </label>
+
+        <label class="field">
+          <span>Sort by</span>
+          <select id="gSort">
+            <option value="relevance">Relevance</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Rating: High to Low</option>
+            <option value="name-asc">Name A–Z</option>
+          </select>
+        </label>
+
+        <button class="btn primary" id="gApply">Apply</button>
+        <button class="btn" id="gReset">Reset</button>
+      </aside>
+
+      <!-- Grid Content -->
+      <section class="grid-content">
+        <div id="gridSummary" class="muted"></div>
+        <div class="grid" id="gridContainer"></div>
+        <div class="pagination" id="gridPager"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="products-data.js"></script>
+  <script src="grid.js"></script>
+</body>
+
+</html>

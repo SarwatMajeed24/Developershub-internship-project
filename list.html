@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product List View</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="list.css" />
+</head>
+<body>
+  <!-- Header (same as Week 1) -->
+  <header class="header container">
+    <a class="logo" href="index.html"><span class="dot"></span>Brand</a>
+    <nav>
+      <a href="list.html" class="active">List View</a> |
+      <a href="grid.html">Grid View</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Products — List View</h1>
+
+    <!-- Filters -->
+    <section class="filters">
+      <input type="text" id="fSearch" placeholder="Search..." />
+      <select id="fCategory">
+        <option value="all">All Categories</option>
+        <option value="Phones">Phones</option>
+        <option value="Cameras">Cameras</option>
+      </select>
+      <input type="number" id="fMin" placeholder="Min Price" />
+      <input type="number" id="fMax" placeholder="Max Price" />
+      <select id="fSort">
+        <option value="relevance">Sort by Relevance</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="rating-desc">Rating: High to Low</option>
+        <option value="name-asc">Name A–Z</option>
+      </select>
+      <button id="applyFilters" class="btn primary">Apply</button>
+      <button id="resetFilters" class="btn">Reset</button>
+    </section>
+
+    <div id="listSummary" class="muted"></div>
+
+    <!-- Product list -->
+    <ul id="listContainer" class="list-view"></ul>
+
+    <!-- Pagination -->
+    <div id="listPager" class="pager"></div>
+  </main>
+
+  <script src="products-data.js"></script>
+  <script src="list.js"></script>
+</body>
+</html>
